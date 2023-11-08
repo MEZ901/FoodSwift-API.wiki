@@ -1,1 +1,6 @@
-Welcome to the FoodSwift-API wiki!
+Welcome to the FoodSwift-API wiki! dedicated to Clean Architecture! Clean Architecture is a software design principle that helps in creating maintainable, flexible, and testable software applications. Our wiki consists of two main sections:
+
+1. [Clean Architecture](https://github.com/MEZ901/FoodSwift-API/wiki/Clean-Architecture): This page provides an overview of Clean Architecture, explaining its concepts and principles. You'll gain a solid understanding of why Clean Architecture is important and how it can benefit your projects.
+2. [Project Structure](https://github.com/MEZ901/FoodSwift-API/wiki/Project-structure): In this section, I share my personal implementation of Clean Architecture within Node.js. I discuss the recommended file structure, directory organization, and component placement based on my own experience and understanding of Clean Architecture principles.
+
+Feel free to explore both sections to learn more about Clean Architecture and my personal approach to implementing it in Node.js. If you have any questions or would like to discuss this further, please don't hesitate to contact me. Happy coding!
